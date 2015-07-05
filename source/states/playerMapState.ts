@@ -20,21 +20,13 @@ import {GameTileMap} from '../gameTileMap';
 export class PlayerMapState extends pow2.State {
   static NAME:string = "map";
   name:string = PlayerMapState.NAME;
-  mapPoint:pow2.Point = null;
   map:GameTileMap = null;
 
   enter(machine:GameStateMachine) {
     super.enter(machine);
-    if (machine.player && this.mapPoint) {
-      machine.player.setPoint(this.mapPoint);
-      this.mapPoint = null;
-    }
     console.log("MAPPPPPPP");
   }
 
   exit(machine:GameStateMachine) {
-    if (machine.player) {
-      this.mapPoint = machine.player.point.clone();
-    }
   }
 }
