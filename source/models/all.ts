@@ -20,4 +20,5 @@ export * from './entityModel';
 export * from './gameStateModel';
 export * from './heroModel';
 export * from './itemModel';
+export * from './usableModel';
 export * from './weaponModel';
